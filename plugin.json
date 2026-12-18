@@ -1,0 +1,17 @@
+{
+  "name": "sql-partitioning-sharding-archival",
+  "displayName": "Table Partitioning, Retention Archival, and Sharding Readiness (Phân vùng Bảng, Lưu trữ Dữ liệu Cũ và Sẵn sàng Sharding)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-partitioning-sharding-archival",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Table Partitioning, Retention Archival, and Sharding Readiness | Phân vùng Bảng, Lưu trữ Dữ liệu Cũ và Sẵn sàng Sharding - Thiết kế phân vùng bảng PostgreSQL khai báo",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-partitioning-sharding-archival (Phân vùng Bảng, Lưu trữ Dữ liệu Cũ và Sẵn sàng Sharding) to my current task",
+    "Validate inputs and checklist for sql-partitioning-sharding-archival"
+  ]
+}
